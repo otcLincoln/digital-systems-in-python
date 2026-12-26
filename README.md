@@ -1,14 +1,12 @@
-# Digital-systems-in-python
-Python implementation of digital logic circuits, progressing towards CPU design
-Digital Systems Design Using Python
+## Digital-systems-in-python
+# Overview
+This repository contains a collection of digital logic 
+and computer architecture projects implemented using Python. 
+The goal is to understand how digital systems work by building
+and testing their fundamental components through code
+before progressing towards processor design.
 
-# About This Project
-
- This repository documents my journey of learning digital systems
- and computer architecture through Python programming.
-
- The objective is to understand how circuits work by
- implementing their logic and functionality from scratch.
+The projects cover combinational logic, arithmetic circuits, an Arithmetic Logic Unit (ALU), and sequential logic circuits.
 
 ## Modules
 ## 1.Logic Gates
@@ -54,6 +52,7 @@ Digital Systems Design Using Python
 - Carry-out support for both shifters
 
 ## 10. Arithmetic Logic Unit
+Developed a complete N-bit ALU integrating arithmetic, logical and shifting operations.
 - N-bit ALU
 - Addition
 - Subtraction
@@ -65,6 +64,21 @@ Digital Systems Design Using Python
 - Logical Right Shift
 - Opcode-based operation selection
 - Carry-out support
+The ALU uses a 3-bit opcode to select between its eight operations.
+## 11.Sequential Logic Circuits
+
+- Latches
+- NOR-based SR Latch
+- NAND-based SR Latch
+- D Latch
+- Flip-Flops
+- SR Flip-Flop
+- D Flip-Flop
+- JK Flip-Flop
+- T Flip-Flop
+
+The flip-flops are modelled as positive-edge-triggered circuits using clock transition detection.
+
 
 
 # Verification and Testing
@@ -84,12 +98,15 @@ Successfully tested:
 - Incrementers and Decrementers
 - N-bit logic gates
 - Arithmetic Logic Unit
+- Sequential Logic Circuits
   
 
 # Upcoming Projects
-- Sequential Logic Circuits
 - Registers and Counters
 - Memory Units
+- Instruction Register
+- RAM and ROM
+- Program Counter
 - Register File
 - Control Unit
 - 8-bit CPU
@@ -101,8 +118,8 @@ Successfully tested:
  Lincoln Otchere-Boadu
 
 # Vision
- To develop a strong foundation in digital systems, computer architecture 
- and semiconductor design with a long-term focus on analog 
- and mixed-signal integrated circuit design
-
+To develop a strong understanding of digital systems 
+and computer architecture through practical implementation, 
+eventually progressing towards processor design, 
+embedded systems and advanced semiconductor design.
  ## Building today. Designing the chips of tomorrow 
