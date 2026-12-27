@@ -79,6 +79,9 @@ The ALU uses a 3-bit opcode to select between its eight operations.
 
 The flip-flops are modelled as positive-edge-triggered circuits using clock transition detection.
 
+## 12.Registers
+- Nbit Register
+- Nbit Shift Register
 
 
 # Verification and Testing
@@ -99,10 +102,12 @@ Successfully tested:
 - N-bit logic gates
 - Arithmetic Logic Unit
 - Sequential Logic Circuits
+- Nbit Register
+- Nbit Shift Register
   
 
 # Upcoming Projects
-- Registers and Counters
+- Counters
 - Memory Units
 - Instruction Register
 - RAM and ROM
